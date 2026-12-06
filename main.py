@@ -7,6 +7,7 @@ one-line joke about AI agents to $MAKEFUN_OUTPUT_DIR/entry.txt
 
 import os
 
+# Fixed text: tournament champion v16r2, panel LAYAK R2.
 JOKE = (
     "I pasted the error message 17 times and my agent still asked me to "
     "paste the error message, then summarized the error I pasted as "
